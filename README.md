@@ -3,7 +3,7 @@ Here is a collection of my verified certificates and practical job simulation in
 
 ---
 
-## 🎯 The Forage Virtual Experience Programs
+## 🎯 Virtual Experience Programs
 There are practical, task-based job simulations where i applied data analytsis skills to real-word business scenarios:
 | program Name | Company / Field | View Certificate |
 | :---| :--- | :--- |
