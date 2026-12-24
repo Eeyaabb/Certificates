@@ -8,5 +8,4 @@ There are practical, task-based job simulations where i applied data analytsis s
 | program Name | Company / Field | View Certificate |
 | :---| :--- | :--- |
 | **Data Analytics Job Simulation** | Deloitte | [View PDF](https://github.com/Eeyaabb/Certificates/blob/2121420fa080934bf76c7f216d6faac0d6c3cc38/Data%20Analytics%20job%20simulation_Deloitte%20certificate.pdf) |
-| **Excel Skills Job Simulation** | Forage | [View PDF](https://github.com/Eeyaabb/certificates/blob/main/Excel%20skills%20job%20simulation_%20Forage%20certificate.pdf) |
-| **Merchandising job simulation** | | [View PDF](https://github.com/Eeyaabb/certificates/blob/main/Merchandising%20job%20simulation%20-%20Eya%20Babi%20-%20The%20Forage%20Academy.pdf) |
+| **Excel Skills Job Simulation**<br>**Merchandising job simulation** | Forage | [View PDF](https://github.com/Eeyaabb/certificates/blob/main/Excel%20skills%20job%20simulation_%20Forage%20certificate.pdf)<br>(https://github.com/Eeyaabb/certificates/blob/main/Merchandising%20job%20simulation%20-%20Eya%20Babi%20-%20The%20Forage%20Academy.pdf) |
